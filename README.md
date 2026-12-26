@@ -1,29 +1,31 @@
 # ai-tutor-home-book
 
-《家里来了个AI家教》配书资源仓。
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-本书 11 份拿来即用的交付物（可打印模板 + 可复制指令清单）收录在本仓 `templates/` 下，与书内章号一一对应，随书稿定稿进度逐章上传：
+Companion resource repository for the book *An AI Tutor Moves In*.
 
-| 章 | 模板 |
+The book's 11 ready-to-use deliverables (printable templates + copy-and-paste prompt lists) are collected under `templates/` in this repository, mapped one-to-one to the chapter numbers in the book and uploaded chapter by chapter as the manuscript is finalized:
+
+| Chapter | Template |
 |---|---|
-| 1 | 家庭辅导分工表（可打印贴冰箱） |
-| 2 | 学期目标卡指令模板 |
-| 3 | AI 上岗设置清单 |
-| 4 | 「路上三问」聊天卡 |
-| 5 | AI 陪写作业指令 |
-| 6 | AI 批改与家长抽检验收清单 |
-| 7 | 错题归档指令与月度翻本流程卡 |
-| 8 | 周末拓展项目菜单与项目验收卡 |
-| 9 | 每周十五分钟验收清单 |
-| 10 | 三条硬边界配置清单 |
-| 11 | 学期复盘会议程模板 |
+| 1 | Family tutoring division-of-labor chart (printable, for the fridge) |
+| 2 | Semester goal card prompt template |
+| 3 | AI onboarding setup checklist |
+| 4 | "Three Questions on the Way" conversation card |
+| 5 | AI homework-coaching prompts |
+| 6 | AI grading and parent spot-check acceptance checklist |
+| 7 | Wrong-answer archiving prompts and monthly review flow card |
+| 8 | Weekend enrichment project menu and project acceptance card |
+| 9 | Weekly fifteen-minute acceptance checklist |
+| 10 | Three hard boundary configuration checklist |
+| 11 | Semester review meeting agenda template |
 
-## 使用说明
+## How to Use
 
-- 模板按章成文，直接打印或复制到你的 AI 工具对话框即可使用。
-- 书内每章末尾都标注了对应模板的文件名。
+- Templates are written chapter by chapter; print them directly or copy them into your AI tool's chat box and use them as is.
+- The end of each chapter in the book gives the file name of the corresponding template.
 
-## 版权与配套
+## Copyright and Companion Materials
 
-- 模板供购买本书的读者个人使用，请勿商用或批量转发。
-- 书籍勘误与模板更新会提交到本仓，建议 Watch 获取更新。
+- The templates are for personal use by readers who purchased the book; commercial use or bulk redistribution is prohibited.
+- Errata and template updates are committed to this repository; Watching the repository is recommended to receive updates.
